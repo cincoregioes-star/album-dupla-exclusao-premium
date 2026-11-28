@@ -1,4 +1,4 @@
-const CACHE='dupla-exclusao-v20-mobilefix-1';
+const CACHE='dupla-exclusao-v20-mobilefix-2';
 const CORE=[
   './','./index.html','./style.css','./ux-mobile-fix-v20.css','./ux-mobile-fix-v20.js','./script.js','./supabase-config.js','./dupla-v13.js','./simulados-v13.js','./manifest.webmanifest','./logo-pedro-queiroz.jpg',
   './professor.html','./professor-v13.js',
